@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCHITECTURE BUREAU | Архитектурное бюро</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Фоновое видео -->
+    <video class="video-background" autoplay muted loop>
+        <source src="https://assets.codepen.io/3364143/screen-record.mp4" type="video/mp4">
+    </video>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="logo">ARCH<span>STUDIO</span></div>
+        <nav class="nav-links">
+            <a href="#home" class="nav-link">Главная</a>
+            <a href="#projects" class="nav-link">Проекты</a>
+            <a href="#team" class="nav-link">Команда</a>
+            <a href="#contact" class="nav-link">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- Герой секция -->
+    <section id="home" class="hero">
+        <h1>Архитектура будущего</h1>
+        <p>Создаем пространства, которые вдохновляют и вдохновляют на новые свершения</p>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Наши проекты</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/2c2c2c/ffffff?text=Modern+Residence" alt="Modern Residence" class="project-img">
+                <div class="project-overlay">
+                    <h3 class="project-title">Современный дом</h3>
+                    <p class="project-desc">Частный резиденция в современном стиле</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/3a3a3a/ffffff?text=Office+Building" alt="Office Building" class="project-img">
+                <div class="project-overlay">
+                    <h3 class="project-title">Офисное здание</h3>
+                    <p class="project-desc">Бизнес-центр класса А</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/1a1a1a/ffffff?text=Cultural+Center" alt="Cultural Center" class="project-img">
+                <div class="project-overlay">
+                    <h3 class="project-title">Культурный центр</h3>
+                    <p class="project-desc">Архитектурный ансамбль для искусства</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section id="team" class="section team-section">
+        <h2 class="section-title">Наша команда</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://placehold.co/200x200/d4af37/000000?text=Alex+Ivanov" alt="Алекс Иванов" class="member-photo">
+                <h3 class="member-name">Варя Смква</h3>
+                <p class="member-position">Главный архитектор</p>
+            </div>
+            <div class="team-member">
+                <img src="https://placehold.co/200x200/d4af37/000000?text=Marina+Petrova" alt="Марина Петрова" class="member-photo">
+                <h3 class="member-name">Варвара Сергеевна</h3>
+                <p class="member-position">Дизайнер интерьеров</p>
+            </div>
+            <div class="team-member">
+                <img src="https://placehold.co/200x200/d4af37/000000?text=Dmitry+Sidorov" alt="Дмитрий Сидоров" class="member-photo">
+                <h3 class="member-name">Семашкова Варвара</h3>
+                <p class="member-position">Инженер-конструктор</p>
+            </div>
+            <div class="team-member">
+                <img src="https://placehold.co/200x200/d4af37/000000?text=Olga+Kozlova" alt="Ольга Козлова" class="member-photo">
+                <h3 class="member-name">Варька просто</h3>
+                <p class="member-position">Архитектор-ландшафт</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt contact-icon"></i>
+                    <div>
+                        <h3>Адрес</h3>
+                        <p>г. Санкт-Петербург, наб. Реки Мойки</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <div>
+                        <h3>Телефон</h3>
+                        <p>+7 (812) 123-45-67</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>rozhik.lr36@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock contact-icon"></i>
+                    <div>
+                        <h3>Режим работы</h3>
+                        <p>Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt" style="margin-right: 10px;"></i>
+                    Интерактивная карта
+                </div>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label class="form-label">Имя</label>
+                    <input type="text" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Сообщение</label>
+                    <textarea class="form-input" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+        </div>
+        <p class="copyright">&copy; 2025 ARCHSTUDIO от Belembo Creative. Все права защищены.</p>
+    </footer>
+
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
